@@ -1,0 +1,14 @@
+appId: org.netizensoftware.netizenmusic
+productName: Netizen-Music
+
+directories:
+  output: build
+
+files:
+  - out/**
+
+linux:
+  target:
+    - AppImage
+  category: Audio
+  artifactName: ${productName}-${version}.${ext}
