@@ -2,6 +2,8 @@
 
 Netizen Music is a minimal music player for Linux built with TypeScript and Electron.
 
+<img width="395" alt="Screenshot From 2026-12-04 04-54-37" src="https://github.com/user-attachments/assets/5340a531-eebe-4852-a6a1-6d7d6f829af6" />
+
 ## Features
 
 - Play local music files.
